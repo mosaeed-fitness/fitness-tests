@@ -496,3 +496,14 @@ h1, h2, h3, .fit-name, .fit-stat-value, .fit-report-title, .fit-card-print-head,
 .fit-photo-thumb { width: 56px; height: 56px; border-radius: 14px; object-fit: cover; border: 1px solid var(--fit-line); }
 .fit-photo-empty { width: 56px; height: 56px; border-radius: 14px; border: 1px dashed var(--fit-line); display: inline-grid; place-items: center; font-size: 10px; color: var(--fit-ink-3); text-align: center; }
 .fit-search-text { display: grid; gap: 2px; min-width: 0; }
+
+/* عدّاد النهاردة وقسم اللي اتختبروا */
+.fit-today-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
+.fit-today-count { font-size: 15px; font-weight: 700; color: var(--fit-ink); font-variant-numeric: tabular-nums; }
+.fit-done-block { margin-top: 18px; border-top: 1px solid var(--fit-line); padding-top: 10px; }
+.fit-done-toggle {
+    display: flex; align-items: center; justify-content: space-between; width: 100%;
+    background: none; border: 0; padding: 8px 2px; font: inherit; font-weight: 700; color: var(--fit-ink); cursor: pointer;
+}
+.fit-done-title { font-size: 14px; }
+.fit-done-arrow { font-size: 10px; color: var(--fit-ink-2); }
