@@ -228,9 +228,9 @@ body { background: var(--ds-page); }
    ============================================================ */
 
 :root {
-    --fit-primary: #12554e;
-    --fit-primary-strong: #0c3f3a;
-    --fit-primary-wash: rgba(18, 85, 78, 0.09);
+    --fit-primary: #17130f;
+    --fit-primary-strong: #000000;
+    --fit-primary-wash: rgba(23, 19, 15, 0.06);
     --fit-surface: #fffdfa;
     --fit-surface-2: #f4f1ea;
     --fit-page: #f7f4ef;
@@ -263,7 +263,7 @@ body { background: var(--ds-page); }
     --ds-ink-4: var(--fit-ink-3);
     --ds-hairline: var(--fit-line);
     --ds-border: var(--fit-line);
-    --ds-teal: var(--fit-primary);
+    --ds-teal: var(--fit-ink);
     --ds-green: var(--fit-good);
     --ds-red: var(--fit-bad);
     --ds-danger: var(--fit-bad);
@@ -429,7 +429,7 @@ body {
 .fit-session-weight { font-size: 12px; color: var(--fit-ink-2); }
 
 .fit-meter { height: 8px; background: var(--fit-surface-2); }
-.fit-meter-fill { background: linear-gradient(90deg, var(--fit-primary), var(--fit-primary-strong)); }
+.fit-meter-fill { background: var(--fit-primary); }
 
 .fit-note { font-size: 14px; line-height: 1.9; color: var(--fit-ink); }
 .fit-notes { font-size: 13px; line-height: 2; color: var(--fit-ink-2); }
@@ -452,4 +452,10 @@ body {
     .fit-actions { gap: 10px; }
     .fit-actions .file-button { flex: 1 1 auto; }
     .fit-list { gap: 14px; }
+}
+
+/* الأسود هو الأساسي: عناوين وأرقام قوية، والخلفية الدافية هي التباين */
+h1, h2, h3, .fit-name, .fit-stat-value, .fit-report-title, .fit-card-print-head, .fit-sheet-title, .fit-timer-clock {
+    color: var(--fit-ink);
+    font-weight: 700;
 }
