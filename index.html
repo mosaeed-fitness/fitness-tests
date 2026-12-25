@@ -10,16 +10,27 @@
 <link rel="apple-touch-icon" href="./icon-192.png" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-title" content="اختبارات اللياقة" />
-<link rel="stylesheet" href="./kit.css" />
-<link rel="stylesheet" href="./style.css" />
+<link rel="stylesheet" href="./kit.css?v=8" />
+<link rel="stylesheet" href="./style.css?v=8" />
 </head>
 <body>
 <div id="root"></div>
-<script type="module" src="./main.js"></script>
+<div id="fit-boot-error" style="display:none;padding:20px;font-family:system-ui,sans-serif;direction:rtl;line-height:1.7">
+  <b>التطبيق مفتحش صح.</b><br>
+  اقفل الصفحة وافتحها تاني. لو المشكلة فضلت، اضغط «تحديث» جوه المتصفح (سحب لتحت في كروم).
+</div>
+<script type="module" src="./main.js?v=8"></script>
 <script>
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () { navigator.serviceWorker.register('./sw.js').catch(function () {}); });
   }
+</script>
+<script>
+  window.addEventListener('error', function () {
+    if (document.getElementById('root').innerHTML.trim() === '') {
+      document.getElementById('fit-boot-error').style.display = 'block';
+    }
+  });
 </script>
 </body>
 </html>
