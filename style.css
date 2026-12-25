@@ -459,3 +459,33 @@ h1, h2, h3, .fit-name, .fit-stat-value, .fit-report-title, .fit-card-print-head,
     color: var(--fit-ink);
     font-weight: 700;
 }
+
+/* نتايج البحث */
+.fit-search-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    background: var(--fit-surface);
+    border: 1px solid var(--fit-line);
+    border-radius: var(--fit-r-md);
+    box-shadow: var(--fit-shadow-1);
+    transition: box-shadow 0.18s var(--fit-ease), transform 0.18s var(--fit-ease);
+}
+.fit-search-row:hover { box-shadow: var(--fit-shadow-2); transform: translateY(-1px); }
+.fit-search-name {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    background: none;
+    border: 0;
+    padding: 4px 0;
+    font: inherit;
+    color: var(--fit-ink);
+    text-align: start;
+    cursor: pointer;
+    min-height: 40px;
+}
+.fit-search-go { font-size: 12px; color: var(--fit-ink-2); }
