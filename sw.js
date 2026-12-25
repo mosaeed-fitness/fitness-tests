@@ -1,11 +1,16 @@
 // Network-first with a cache fallback: the app works offline, and a new version lands as soon as
 // the phone is online instead of being pinned to the first copy it ever saw.
-const CACHE = 'fitness-app-v2';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
+const CACHE = 'fitness-app-v3';
+const SHELL = [
+    './', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png',
+    './kit.css', './style.css', './main.js',
+];
 
 self.addEventListener('install', (event) => {
     event.waitUntil(
-        caches.open(CACHE).then((cache) => cache.addAll(SHELL)).catch(() => {}).then(() => self.skipWaiting())
+        caches.open(CACHE)
+            .then((cache) => cache.addAll(SHELL).catch(() => {}))
+            .then(() => self.skipWaiting())
     );
 });
 
@@ -18,12 +23,28 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
-    if (event.request.method !== 'GET') return;
+    const request = event.request;
+    if (request.method !== 'GET') return;
+    const url = new URL(request.url);
+    if (url.origin !== self.location.origin) return;
+
     event.respondWith(
-        fetch(event.request).then((response) => {
-            const copy = response.clone();
-            caches.open(CACHE).then((cache) => cache.put(event.request, copy)).catch(() => {});
-            return response;
-        }).catch(() => caches.match(event.request).then((hit) => hit || caches.match('./index.html')))
+        fetch(request, { cache: 'no-store' })
+            .then((response) => {
+                if (response && response.ok) {
+                    const copy = response.clone();
+                    caches.open(CACHE).then((cache) => cache.put(request, copy)).catch(() => {});
+                }
+                return response;
+            })
+            .catch(() => caches.match(request).then((hit) => {
+                if (hit) return hit;
+                // تنقّل: رجّع الصفحة الأساسية من الكاش لو موجودة
+                if (request.mode === 'navigate') {
+                    return caches.match('./index.html').then((page) => page || Response.error());
+                }
+                // ملف مش في الكاش والنت واقف: رجّع خطأ نت واضح بدل ما الصفحة تفصل
+                return Response.error();
+            }))
     );
 });
