@@ -518,3 +518,17 @@ h1, h2, h3, .fit-name, .fit-stat-value, .fit-report-title, .fit-card-print-head,
     border-radius: 50%; background: var(--fit-good-wash); color: var(--fit-good);
     font-size: 11px; font-weight: 700; vertical-align: middle;
 }
+
+/* تابس ملف المختبر */
+.fit-tabs {
+    display: flex; gap: 4px; padding: 4px; background: var(--fit-surface-2);
+    border: 1px solid var(--fit-line); border-radius: 999px; margin: 6px 0 14px;
+    overflow-x: auto; scrollbar-width: none;
+}
+.fit-tabs::-webkit-scrollbar { display: none; }
+.fit-tab {
+    flex: 1 0 auto; min-height: 38px; padding: 0 14px; border: 0; border-radius: 999px;
+    background: transparent; color: var(--fit-ink-2); font: inherit; font-size: 13px; font-weight: 600;
+    cursor: pointer; transition: background-color 0.16s var(--fit-ease), color 0.16s var(--fit-ease);
+}
+.fit-tab.is-on { background: var(--fit-surface); color: var(--fit-ink); box-shadow: var(--fit-shadow-1); }
