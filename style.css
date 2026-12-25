@@ -228,21 +228,21 @@ body { background: var(--ds-page); }
    ============================================================ */
 
 :root {
-    --fit-primary: #0f766e;
-    --fit-primary-strong: #0b5d57;
-    --fit-primary-wash: rgba(15, 118, 110, 0.10);
-    --fit-surface: #ffffff;
-    --fit-surface-2: #f6f7f8;
-    --fit-page: #eef0f2;
-    --fit-line: #e3e6ea;
-    --fit-ink: #14181d;
-    --fit-ink-2: #5b6570;
-    --fit-ink-3: #8b95a1;
-    --fit-good: #12805c;
+    --fit-primary: #12554e;
+    --fit-primary-strong: #0c3f3a;
+    --fit-primary-wash: rgba(18, 85, 78, 0.09);
+    --fit-surface: #fffdfa;
+    --fit-surface-2: #f4f1ea;
+    --fit-page: #f7f4ef;
+    --fit-line: #e6dfd4;
+    --fit-ink: #1c1a17;
+    --fit-ink-2: #6b645b;
+    --fit-ink-3: #9a9288;
+    --fit-good: #1f7a5c;
     --fit-good-wash: rgba(18, 128, 92, 0.10);
-    --fit-warn: #b06f16;
+    --fit-warn: #a9761f;
     --fit-warn-wash: rgba(176, 111, 22, 0.12);
-    --fit-bad: #b3261e;
+    --fit-bad: #a63a2e;
     --fit-bad-wash: rgba(179, 38, 30, 0.09);
     --fit-r-sm: 10px;
     --fit-r-md: 14px;
