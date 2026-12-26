@@ -894,3 +894,5 @@ select.fit-input { color: var(--fit-ink); }
 [data-fit-view="day"] .fit-input-score { min-height: 56px; font-size: 24px; }
 [data-fit-view="day"] .fit-day-test .file-button { min-height: 46px; padding: 0 16px; }
 [data-fit-view="day"] .file-closing { display: none; }
+
+.fit-step-save .file-button[data-variant="primary"] { box-shadow: 0 8px 20px -18px rgba(216, 180, 95, 0.75); }
