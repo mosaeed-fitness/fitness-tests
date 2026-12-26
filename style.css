@@ -1010,3 +1010,21 @@ html, body, .file-card, .file-card * {
 @font-face { font-family: "GT America"; src: local("Helvetica Neue"), local("Arial"); font-display: swap; }
 @font-face { font-family: "KMR Melange Grotesk"; src: local("Helvetica Neue"), local("Arial"); font-display: swap; }
 @font-face { font-family: "Season Mix"; src: local("Georgia"), local("Times New Roman"); font-display: swap; }
+
+/* مؤقت بصوت: سطر الحالة + نبض أحمر في آخر ١٠ ثواني */
+.fit-timer-hint {
+    margin: 0;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--fit-gold-strong);
+    font-variant-numeric: tabular-nums;
+}
+.fit-timer-clock-alert {
+    color: #ff6b5a !important;
+    animation: fit-timer-pulse 1s ease-in-out infinite;
+}
+@keyframes fit-timer-pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
