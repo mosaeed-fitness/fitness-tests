@@ -844,3 +844,12 @@ select.fit-input { color: var(--fit-ink); }
     .fit-report-meta, .fit-report-note, .fit-report-sign { color: #555 !important; }
     .fit-cell, .fit-stat, .fit-pill, .fit-chip { background: #f4f4f4 !important; color: #111 !important; }
 }
+
+/* أي زرار مفعّل (aria-pressed) خلفيته ذهبية: النص غامق عشان يبان */
+.file-button[aria-pressed="true"] {
+    background: linear-gradient(180deg, #f0cf7a 0%, #cfa64a 100%);
+    border-color: #b8912f;
+    color: #14110c;
+    font-weight: 700;
+}
+.file-size, .file-close, .file-badge { color: #14110c; }
