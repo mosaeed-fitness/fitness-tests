@@ -685,3 +685,12 @@ html:not([data-fit-theme="dark"]) {
     body.is-sheet .fit-a4-table tfoot { display: table-footer-group; }
     .fit-a4-table th, .fit-a4-table td { border-color: #000 !important; }
 }
+
+/* رقم المختبر */
+.fit-no {
+    display: inline-block; margin-inline-end: 6px; padding: 0 6px; border-radius: 6px;
+    border: 1px solid var(--fit-line); background: var(--fit-surface-2);
+    font-size: 11px; font-weight: 700; color: var(--fit-ink-2); letter-spacing: 0.3px;
+}
+.fit-qr-code { margin: 0; text-align: center; font-size: 14px; color: var(--fit-ink); }
+.fit-a4-c-code { width: 18mm; }
