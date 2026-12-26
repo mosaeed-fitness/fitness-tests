@@ -194,7 +194,7 @@ body { background: var(--ds-page); }
 .fit-person-head { display: flex; align-items: center; gap: 10px; }
 .fit-person-head .fit-name { flex: 1; }
 
-.fit-person-photo { display: block; width: 100%; max-height: 460px; object-fit: contain; background: var(--ds-raised); border-radius: 12px; }
+.fit-person-photo { display: block; width: auto; max-width: 100%; max-height: 68vh; margin-inline: auto; object-fit: contain; background: var(--fit-surface-2); border: 1px solid var(--fit-line); border-radius: 12px; }
 
 .fit-cell-rating { font-size: 10px; line-height: 14px; color: var(--ds-ink-2); }
 .fit-cell-rating.is-good { color: var(--ds-teal); }
@@ -536,7 +536,7 @@ h1, h2, h3, .fit-name, .fit-stat-value, .fit-report-title, .fit-card-print-head,
 /* صور التطور */
 .fit-shot-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; }
 .fit-shot { margin: 0; display: grid; gap: 4px; }
-.fit-shot img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 12px; border: 1px solid var(--fit-line); }
+.fit-shot img { width: 100%; height: auto; max-height: 380px; object-fit: contain; background: var(--fit-surface-2); border-radius: 12px; border: 1px solid var(--fit-line); }
 .fit-shot figcaption { font-size: 11px; color: var(--fit-ink-2); text-align: center; }
 
 /* الرسم البياني للتطور */
