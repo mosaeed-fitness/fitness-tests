@@ -723,12 +723,13 @@ html:not([data-fit-theme="dark"]) {
 html { background: #080706; }
 body {
     background-color: #080706;
-    background-image: url("./bg.jpg");
     background-size: cover;
     background-position: center top;
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
+/* الصورة بتتحمّل بعد ما المحتوى يظهر — html.fit-bg-ready بيضاف بعد التحميل */
+html.fit-bg-ready body { background-image: url("./bg.jpg"); }
 body::before {
     content: "";
     position: fixed;
@@ -746,8 +747,7 @@ body::before {
     border-radius: 20px;
     border: 1px solid rgba(216, 180, 95, 0.30);
     background-image:
-        linear-gradient(180deg, rgba(8, 7, 6, 0.55) 0%, rgba(8, 7, 6, 0.86) 45%, rgba(10, 9, 8, 0.98) 100%),
-        url("./hero.jpg");
+        linear-gradient(180deg, rgba(8, 7, 6, 0.55) 0%, rgba(8, 7, 6, 0.86) 45%, rgba(10, 9, 8, 0.98) 100%);
     background-size: cover, cover;
     background-position: center, center top;
     background-repeat: no-repeat;
@@ -982,3 +982,9 @@ select.fit-input { color: var(--fit-ink); }
 .fit-day-photo-pick .fit-day-photo-text { font-size: 14px; line-height: 19px; }
 .fit-day-photo-note { flex: 1 1 100%; font-size: 11.5px; line-height: 17px; color: var(--fit-ink-2); }
 .fit-day-photo-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+
+html.fit-bg-ready .file-header {
+    background-image:
+        linear-gradient(180deg, rgba(8, 7, 6, 0.55) 0%, rgba(8, 7, 6, 0.86) 45%, rgba(10, 9, 8, 0.98) 100%),
+        url("./hero.jpg");
+}
