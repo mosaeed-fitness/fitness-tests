@@ -902,3 +902,34 @@ select.fit-input { color: var(--fit-ink); }
 [data-fit-view="report"] .file-header .file-title { font-size: 24px; }
 [data-fit-view="report"] .file-header .file-intro { display: none; }
 [data-fit-view="report"] .file-closing { display: none; }
+
+/* سلة حذف جنب كل مختبر + تأكيد */
+.fit-del {
+    width: 36px; height: 36px; flex: 0 0 auto;
+    display: grid; place-items: center;
+    border-radius: 10px;
+    border: 1px solid rgba(239, 138, 122, 0.35);
+    background: rgba(239, 138, 122, 0.10);
+    color: #ffa596;
+    cursor: pointer;
+}
+.fit-del svg { width: 18px; height: 18px; }
+.fit-del:hover { background: rgba(239, 138, 122, 0.20); }
+.fit-del-row {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    padding: 10px 12px; margin-top: -4px;
+    border: 1px solid rgba(239, 138, 122, 0.38);
+    border-radius: 14px;
+    background: rgba(239, 138, 122, 0.08);
+    color: var(--fit-ink);
+    font-size: 13px; line-height: 19px;
+}
+.fit-del-row > span { flex: 1 1 100%; }
+.fit-del-note {
+    display: flex; align-items: center; gap: 8px;
+    padding: 10px 12px; border-radius: 12px;
+    border: 1px solid rgba(216, 180, 95, 0.38);
+    background: rgba(216, 180, 95, 0.12);
+    color: var(--fit-ink);
+    font-size: 13px; line-height: 19px;
+}
