@@ -658,7 +658,7 @@ html:not([data-fit-theme="dark"]) {
 .fit-a4-title { font-size: 17pt; font-weight: 700; }
 .fit-a4-meta { font-size: 10pt; color: #000; }
 .fit-a4-table { width: 100%; border-collapse: collapse; font-size: 9.5pt; }
-.fit-a4-table th, .fit-a4-table td { border: 0.7pt solid #000; padding: 2mm 1.2mm; text-align: center; }
+.fit-a4-table th, .fit-a4-table td { border: 0.7pt solid #000; padding: 2mm 1.2mm; text-align: center; white-space: nowrap; }
 .fit-a4-table thead th { font-weight: 700; border-bottom-width: 1.4pt; }
 .fit-a4-table tbody tr { break-inside: avoid; page-break-inside: avoid; }
 .fit-a4-c-no { width: 8mm; }
@@ -694,3 +694,4 @@ html:not([data-fit-theme="dark"]) {
 }
 .fit-qr-code { margin: 0; text-align: center; font-size: 14px; color: var(--fit-ink); }
 .fit-a4-c-code { width: 18mm; }
+.fit-a4-table th:last-child, .fit-a4-table td:last-child { width: 14mm; }
