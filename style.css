@@ -1048,3 +1048,13 @@ html, body, .file-card, .file-card * {
 .fit-week-name { font-weight: 700; color: var(--fit-gold-strong); }
 .fit-week-load { font-size: 13px; }
 .fit-week-detail { grid-column: 1 / -1; font-size: 13px; line-height: 1.6; opacity: 0.9; }
+
+/* الجري: ٤ محاولات + خارج الزمن */
+.fit-attempts { display: grid; gap: 8px; }
+.fit-attempts-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.fit-attempt { display: grid; gap: 3px; }
+.fit-attempt-label { font-size: 11px; opacity: 0.75; text-align: center; }
+.fit-attempt-input { text-align: center; font-variant-numeric: tabular-nums; padding: 8px 4px; }
+.fit-attempt-input:disabled { opacity: 0.35; }
+.fit-attempts-foot { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.fit-test-line-tight { justify-content: flex-end; gap: 8px; margin-top: 2px; }
