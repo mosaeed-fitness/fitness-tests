@@ -642,3 +642,18 @@ html:not([data-fit-theme="dark"]) {
 .fit-test-line .file-button.is-compact { min-height: 40px; }
 
 
+
+/* وضع يوم الاختبار */
+.fit-day-ident { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.fit-day-total { display: flex; align-items: baseline; gap: 10px; padding: 10px 12px; border-radius: 12px; background: var(--fit-surface-2); border: 1px solid var(--fit-line); }
+.fit-day-total-label { font-size: 12px; color: var(--fit-ink-2); }
+.fit-day-total-value { font-size: 18px; font-weight: 700; color: var(--fit-ink); }
+.fit-day-total-note { margin-inline-start: auto; font-size: 12px; color: var(--fit-ink-2); }
+.fit-day-saved { display: flex; align-items: baseline; gap: 10px; padding: 10px 12px; border-radius: 12px; background: var(--fit-good-wash); border: 1px solid var(--fit-good); }
+.fit-day-saved-name { font-size: 14px; font-weight: 700; color: var(--fit-good); }
+.fit-day-saved-score { margin-inline-start: auto; font-size: 14px; font-weight: 700; color: var(--fit-good); }
+.fit-day-test .fit-test-head { align-items: center; }
+.fit-test-index { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--fit-surface-2); border: 1px solid var(--fit-line); font-size: 11px; font-weight: 700; color: var(--fit-ink-2); }
+.fit-day-foot { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 6px; padding-top: 12px; border-top: 1px solid var(--fit-line); }
+.fit-day-count { font-size: 13px; font-weight: 600; color: var(--fit-ink-2); }
+@media (max-width: 420px) { .fit-day-ident { grid-template-columns: 1fr; } }
