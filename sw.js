@@ -1,9 +1,9 @@
 // Network-first with a cache fallback: the app works offline, and a new version lands as soon as
 // the phone is online instead of being pinned to the first copy it ever saw.
-const CACHE = 'fitness-app-v7';
+const CACHE = 'fitness-app-v8';
 const SHELL = [
     './', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png',
-    './kit.css', './style.css', './main.js', './bg.jpg?v=69', './hero.jpg?v=69',
+    './kit.css', './style.css', './main.js', './bg.jpg?v=70', './hero.jpg?v=70',
 ];
 
 self.addEventListener('install', (event) => {
