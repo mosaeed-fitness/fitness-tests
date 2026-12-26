@@ -1028,3 +1028,23 @@ html, body, .file-card, .file-card * {
     0%, 100% { opacity: 1; }
     50% { opacity: 0.5; }
 }
+
+/* خطة التمارين: كروت الأيام والتدرّج */
+.fit-plan { display: grid; gap: 10px; }
+.fit-plan-card { border: 1px solid rgba(242, 212, 137, 0.35); border-radius: 12px; padding: 10px 12px; display: grid; gap: 6px; background: rgba(0, 0, 0, 0.25); }
+.fit-plan-card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.fit-plan-day { border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 12px; padding: 10px 12px; display: grid; gap: 8px; }
+.fit-plan-day.is-train { border-color: rgba(242, 212, 137, 0.4); }
+.fit-plan-day.is-easy { border-color: rgba(255, 255, 255, 0.2); }
+.fit-plan-day.is-rest { border-color: rgba(255, 255, 255, 0.1); opacity: 0.9; }
+.fit-plan-day-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.fit-plan-day-name { font-weight: 700; color: var(--fit-gold-strong); }
+.fit-plan-day-focus { font-size: 13px; flex: 1; }
+.fit-plan-day-len { font-size: 12px; opacity: 0.75; font-variant-numeric: tabular-nums; }
+.fit-plan-block { display: grid; gap: 4px; }
+.fit-plan-block-title { font-size: 12px; letter-spacing: 0.02em; opacity: 0.8; }
+.fit-weeks { display: grid; gap: 8px; }
+.fit-week { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 10px; padding: 8px 10px; }
+.fit-week-name { font-weight: 700; color: var(--fit-gold-strong); }
+.fit-week-load { font-size: 13px; }
+.fit-week-detail { grid-column: 1 / -1; font-size: 13px; line-height: 1.6; opacity: 0.9; }
