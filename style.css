@@ -896,3 +896,9 @@ select.fit-input { color: var(--fit-ink); }
 [data-fit-view="day"] .file-closing { display: none; }
 
 .fit-step-save .file-button[data-variant="primary"] { box-shadow: 0 8px 20px -18px rgba(216, 180, 95, 0.75); }
+
+/* شاشة التقرير: هيدر مختصر عشان الجدول يبان أسرع */
+[data-fit-view="report"] .file-header { padding: 14px 16px 12px; border-radius: 16px; }
+[data-fit-view="report"] .file-header .file-title { font-size: 24px; }
+[data-fit-view="report"] .file-header .file-intro { display: none; }
+[data-fit-view="report"] .file-closing { display: none; }
