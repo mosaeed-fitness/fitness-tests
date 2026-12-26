@@ -3,7 +3,7 @@
 const CACHE = 'fitness-app-v7';
 const SHELL = [
     './', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png',
-    './kit.css', './style.css', './main.js', './bg.jpg?v=68', './hero.jpg?v=68',
+    './kit.css', './style.css', './main.js', './bg.jpg?v=69', './hero.jpg?v=69',
 ];
 
 self.addEventListener('install', (event) => {
