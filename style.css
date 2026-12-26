@@ -933,3 +933,35 @@ select.fit-input { color: var(--fit-ink); }
     color: var(--fit-ink);
     font-size: 13px; line-height: 19px;
 }
+
+/* صورة المختبر في خطوة ١ — اختيارية */
+.fit-day-photo { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.fit-day-photo-input { display: none; }
+.fit-day-photo-add {
+    display: flex; align-items: center; gap: 12px;
+    width: 100%; min-height: 64px; padding: 10px 14px;
+    border-radius: 14px;
+    border: 1px dashed rgba(216, 180, 95, 0.45);
+    background: rgba(216, 180, 95, 0.06);
+    color: var(--fit-ink);
+    cursor: pointer;
+    text-align: start;
+}
+.fit-day-photo-icon {
+    width: 42px; height: 42px; flex: 0 0 auto;
+    display: grid; place-items: center;
+    border-radius: 12px;
+    background: rgba(216, 180, 95, 0.16);
+    color: #f0cf7a;
+}
+.fit-day-photo-icon svg { width: 22px; height: 22px; }
+.fit-day-photo-text { font-size: 15px; font-weight: 700; line-height: 21px; }
+.fit-day-photo-text > span { display: block; font-size: 12px; font-weight: 500; color: var(--fit-ink-2); }
+.fit-day-photo-img {
+    width: 92px; height: 92px; flex: 0 0 auto;
+    object-fit: contain;
+    border-radius: 14px;
+    border: 1px solid rgba(216, 180, 95, 0.35);
+    background: #0a0908;
+}
+.fit-day-photo-actions { display: grid; gap: 6px; }
