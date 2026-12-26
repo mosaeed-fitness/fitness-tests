@@ -988,3 +988,12 @@ html.fit-bg-ready .file-header {
         linear-gradient(180deg, rgba(8, 7, 6, 0.55) 0%, rgba(8, 7, 6, 0.86) 45%, rgba(10, 9, 8, 0.98) 100%),
         url("./hero.jpg");
 }
+
+/* خطوط النظام بدل ملفات الخطوط اللاتينية (حوالي ٢٤٠ كيلو) — العربي أصلاً بيتعرض بخط الجهاز */
+:root, html, body {
+    --ds-font-display: -apple-system, "SF Pro Display", "Segoe UI", "Noto Naskh Arabic", Tahoma, system-ui, sans-serif;
+    --ds-font-text: -apple-system, "SF Pro Text", "Segoe UI", "Noto Naskh Arabic", Tahoma, system-ui, sans-serif;
+}
+body, .file-card, .file-card * {
+    font-family: -apple-system, "SF Pro Text", "Segoe UI", "Noto Naskh Arabic", Tahoma, system-ui, sans-serif;
+}
