@@ -538,3 +538,105 @@ h1, h2, h3, .fit-name, .fit-stat-value, .fit-report-title, .fit-card-print-head,
 .fit-shot { margin: 0; display: grid; gap: 4px; }
 .fit-shot img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 12px; border: 1px solid var(--fit-line); }
 .fit-shot figcaption { font-size: 11px; color: var(--fit-ink-2); text-align: center; }
+
+/* الرسم البياني للتطور */
+:root, [data-fit-theme="light"] {
+    --fit-c1: #B4552D;
+    --fit-c2: #2F6F5E;
+    --fit-c3: #7A4E8C;
+    --fit-c4: #2A5C8A;
+    --fit-c5: #A9761F;
+    --fit-cw: #8A8078;
+}
+[data-fit-theme="dark"] {
+    --fit-c1: #E08B62;
+    --fit-c2: #7FC2AC;
+    --fit-c3: #C39BD8;
+    --fit-c4: #7FA9D8;
+    --fit-c5: #D9B05F;
+    --fit-cw: #A79C93;
+}
+.fit-chart { display: block; width: 100%; max-width: 430px; height: auto; margin: 4px 0 2px; overflow: visible; }
+.fit-chart-grid { stroke: var(--fit-line); stroke-width: 1; }
+.fit-chart-axis { fill: var(--fit-ink-2); font-size: 9px; font-family: inherit; }
+.fit-chart-num { fill: var(--fit-ink-2); font-size: 9px; font-family: inherit; }
+.fit-chart-best { fill: var(--fit-ink); font-size: 10px; font-weight: 700; font-family: inherit; }
+.fit-legend { display: flex; flex-wrap: wrap; gap: 6px 12px; margin: 2px 0 6px; }
+.fit-legend-item { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: var(--fit-ink-2); }
+.fit-legend-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: 0 0 auto; }
+.fit-legend-dot.is-weight { background: var(--fit-cw); }
+.fit-chart-table-wrap { overflow-x: auto; margin-top: 10px; }
+.fit-chart-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.fit-chart-table th, .fit-chart-table td { padding: 6px 4px; text-align: start; border-bottom: 1px solid var(--fit-line); white-space: nowrap; }
+.fit-chart-table th { font-weight: 600; color: var(--fit-ink-2); font-size: 11px; }
+.fit-chart-table td.is-good { color: var(--fit-good); font-weight: 600; }
+.fit-chart-table td.is-bad { color: var(--fit-bad); font-weight: 600; }
+.fit-chart-table td.is-quiet { color: var(--fit-ink-2); }
+.fit-chart-name { display: inline-flex; align-items: center; gap: 5px; }
+.fit-report-chart { margin: 10px 0 4px; }
+
+@media print {
+    :root, [data-fit-theme="dark"] {
+        --fit-c1: #B4552D; --fit-c2: #2F6F5E; --fit-c3: #7A4E8C; --fit-c4: #2A5C8A; --fit-c5: #A9761F; --fit-cw: #8A8078;
+        --fit-ink: #000; --fit-ink-2: #444; --fit-line: #ccc;
+    }
+    .fit-report-chart { break-inside: avoid; page-break-inside: avoid; }
+}
+
+/* أقسام ملف المختبر (أكورديون) */
+.fit-sec {
+    border: 1px solid var(--fit-line); border-radius: 16px; background: var(--fit-surface);
+    margin: 0 0 10px; overflow: hidden;
+}
+.fit-sec-head {
+    width: 100%; display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; align-items: center;
+    padding: 14px; background: none; border: 0; font: inherit; text-align: start; cursor: pointer; min-height: 58px;
+}
+.fit-sec-title { font-size: 15px; font-weight: 700; color: var(--fit-ink); line-height: 22px; }
+.fit-sec-arrow { grid-column: 2; grid-row: 1 / span 2; color: var(--fit-ink-2); font-size: 11px; }
+.fit-sec-summary { grid-column: 1; font-size: 12px; line-height: 18px; color: var(--fit-ink-2); }
+.fit-sec-body { padding: 0 14px 16px; display: grid; gap: 12px; }
+.fit-sec-body > .file-group { margin: 0; }
+
+/* ============================================================
+   ضبط الألوان والتباين — دافي ومقروء في الشمس
+   ============================================================ */
+html:not([data-fit-theme="dark"]) {
+    --fit-page: #f6f2ea;
+    --fit-surface: #fdfaf3;
+    --fit-surface-2: #f1ece2;
+    --fit-line: #e4dccd;
+    --fit-ink: #1b1916;
+    --fit-ink-2: #57504a;
+    --fit-ink-3: #7a7269;
+    --fit-good: #1b6b4f;
+    --fit-good-wash: rgba(27, 107, 79, 0.11);
+    --fit-warn: #8a5a12;
+    --fit-warn-wash: rgba(138, 90, 18, 0.13);
+    --fit-bad: #9e3226;
+    --fit-bad-wash: rgba(158, 50, 38, 0.10);
+}
+[data-fit-theme="dark"] {
+    --fit-ink-2: #b6c0cb;
+    --fit-ink-3: #8b96a2;
+    --fit-good: #5fdcaa;
+    --fit-warn: #eab55c;
+    --fit-bad: #ff9a90;
+}
+
+/* نصوص صغيرة أوضح */
+.fit-cell-label { font-size: 12px; line-height: 16px; color: var(--fit-ink-2); font-weight: 600; }
+.fit-cell-score { font-size: 12px; line-height: 16px; font-weight: 700; }
+.fit-cell-rating { font-size: 11px; line-height: 15px; font-weight: 700; }
+.fit-chip { font-size: 12px; line-height: 20px; }
+.fit-session-weight { font-size: 12px; color: var(--fit-ink-2); }
+.fit-hint, .fit-error, .fit-note { font-size: 14px; line-height: 22px; }
+.fit-chart-axis { font-size: 10px; }
+.fit-chart-num { font-size: 10px; }
+
+/* أرقام وأزرار أكبر في شاشة التسجيل */
+.fit-input-score { font-size: 24px; font-weight: 700; text-align: center; min-height: 54px; }
+.fit-test-name { font-size: 15px; font-weight: 700; color: var(--fit-ink); }
+.fit-test-unit { font-size: 12px; color: var(--fit-ink-2); }
+.fit-actions .file-button:not(.is-compact) { min-height: 46px; font-size: 15px; }
+.fit-test-line .file-button.is-compact { min-height: 40px; }
