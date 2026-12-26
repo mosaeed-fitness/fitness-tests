@@ -657,3 +657,190 @@ html:not([data-fit-theme="dark"]) {
 .fit-day-foot { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 6px; padding-top: 12px; border-top: 1px solid var(--fit-line); }
 .fit-day-count { font-size: 13px; font-weight: 600; color: var(--fit-ink-2); }
 @media (max-width: 420px) { .fit-day-ident { grid-template-columns: 1fr; } }
+
+/* ============================================================
+   BLACK & GOLD — لوحة الصورة: أسود + ذهبي
+   ============================================================ */
+
+:root,
+[data-fit-theme="light"],
+[data-fit-theme="dark"] {
+    color-scheme: dark;
+
+    --fit-gold: #d8b45f;
+    --fit-gold-strong: #f2d489;
+    --fit-gold-deep: #a8802c;
+
+    --fit-primary: #d8b45f;
+    --fit-primary-strong: #f2d489;
+    --fit-primary-wash: rgba(216, 180, 95, 0.14);
+
+    --fit-surface: #14110d;
+    --fit-surface-2: #1f1a13;
+    --fit-page: #0a0908;
+    --fit-line: rgba(216, 180, 95, 0.22);
+    --fit-ink: #f7f0e2;
+    --fit-ink-2: #c6b79c;
+    --fit-ink-3: #94886f;
+    --fit-good: #f0d089;
+    --fit-good-wash: rgba(240, 208, 137, 0.14);
+    --fit-warn: #e0a94a;
+    --fit-warn-wash: rgba(224, 169, 74, 0.15);
+    --fit-bad: #ef8a7a;
+    --fit-bad-wash: rgba(239, 138, 122, 0.14);
+    --fit-shadow-1: 0 1px 2px rgba(0, 0, 0, 0.5);
+    --fit-shadow-2: 0 8px 22px -12px rgba(0, 0, 0, 0.8);
+    --fit-shadow-3: 0 22px 48px -26px rgba(0, 0, 0, 0.9);
+
+    --fit-c1: #e8c87e;
+    --fit-c2: #f2ede0;
+    --fit-c3: #b98a2f;
+    --fit-c4: #9dbfa8;
+    --fit-c5: #d9b05f;
+    --fit-cw: #a79c93;
+
+    --ds-page: var(--fit-page);
+    --ds-bg1: #17130e;
+    --ds-bg2: var(--fit-surface-2);
+    --ds-bg3: var(--fit-surface-2);
+    --ds-raised: var(--fit-surface-2);
+    --ds-ink: var(--fit-ink);
+    --ds-ink-2: var(--fit-ink-2);
+    --ds-ink-3: var(--fit-ink-3);
+    --ds-ink-4: var(--fit-ink-3);
+    --ds-hairline: var(--fit-line);
+    --ds-border: var(--fit-line);
+    --ds-teal: var(--fit-gold);
+    --ds-green: var(--fit-good);
+    --ds-red: var(--fit-bad);
+    --ds-danger: var(--fit-bad);
+    --ds-danger-wash: var(--fit-bad-wash);
+    --ds-success-wash: var(--fit-good-wash);
+    --ds-white: #fff;
+}
+
+/* خلفية البرنامج: صورة الاختبارات مع طبقة تعتيم */
+html { background: #080706; }
+body {
+    background-color: #080706;
+    background-image: url("./bg.jpg");
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background:
+        linear-gradient(180deg, rgba(6, 6, 5, 0.62) 0%, rgba(6, 6, 5, 0.82) 42%, rgba(6, 6, 5, 0.94) 100%);
+}
+#root { position: relative; z-index: 1; }
+
+/* الهيدر: شريط الصورة + عنوان ذهبي */
+.file-header {
+    padding: 22px 18px 18px;
+    border-radius: 20px;
+    border: 1px solid rgba(216, 180, 95, 0.30);
+    background-image:
+        linear-gradient(180deg, rgba(8, 7, 6, 0.58) 0%, rgba(8, 7, 6, 0.82) 52%, rgba(10, 9, 8, 0.95) 100%),
+        url("./hero.jpg");
+    background-size: cover, cover;
+    background-position: center, center top;
+    background-repeat: no-repeat;
+    box-shadow: 0 24px 46px -32px #000;
+}
+.file-header .file-title { color: var(--fit-gold-strong); font-weight: 700; text-shadow: 0 2px 14px rgba(0, 0, 0, 0.75); }
+.file-header .file-fact, .file-header .file-fact.is-known { color: var(--fit-gold); font-weight: 600; }
+.file-header .file-intro { color: #d9cdb6; }
+
+/* الكروت: أسود شبه شفاف فوق الصورة */
+.fit-person, .fit-stat, .fit-session, .fit-test, .fit-timer,
+.fit-card-print, .fit-report, .fit-guide, .fit-search-row {
+    background-color: rgba(20, 17, 13, 0.93);
+    border-color: rgba(216, 180, 95, 0.22);
+}
+.fit-nav { background: rgba(20, 17, 13, 0.9); border-color: rgba(216, 180, 95, 0.24); }
+.fit-tabs { background: rgba(20, 17, 13, 0.9); }
+
+/* الأزرار: الذهبي هو الأساسي */
+.file-button[data-variant="primary"] {
+    background: linear-gradient(180deg, #f0cf7a 0%, #cfa64a 100%);
+    border-color: #b8912f;
+    color: #14110c;
+    font-weight: 700;
+    box-shadow: 0 12px 24px -16px rgba(216, 180, 95, 0.95);
+}
+.file-button[data-variant="primary"]:hover {
+    background: linear-gradient(180deg, #f8de97 0%, #d9b45f 100%);
+    border-color: #c8a248;
+}
+[data-fit-theme="dark"] .file-button[data-variant="primary"] { color: #14110c; }
+.file-button { background: rgba(20, 17, 13, 0.92); border-color: rgba(216, 180, 95, 0.28); color: var(--fit-ink); }
+.file-button:hover { border-color: rgba(216, 180, 95, 0.55); }
+.fit-nav .file-button { background: transparent; border-color: transparent; color: var(--fit-ink-2); }
+.fit-nav .file-button[aria-pressed="true"] {
+    background: linear-gradient(180deg, #f0cf7a 0%, #cfa64a 100%);
+    color: #14110c;
+    font-weight: 700;
+}
+[data-fit-theme="dark"] .fit-nav .file-button[aria-pressed="true"] { color: #14110c; }
+
+/* الأرقام المهمة: ذهبي */
+.fit-total, .fit-session-total, .fit-avg-value, .fit-rank-total, .fit-stat-value.is-gold { color: var(--fit-gold); }
+.fit-day-total { background: rgba(216, 180, 95, 0.09); border-color: rgba(216, 180, 95, 0.36); }
+.fit-day-total-value { color: var(--fit-gold-strong); font-size: 20px; font-variant-numeric: tabular-nums; }
+.fit-day-total-note { color: var(--fit-ink-2); }
+.fit-input-score {
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+    color: var(--fit-gold-strong);
+    background: #0d0b09;
+    border-color: rgba(216, 180, 95, 0.30);
+}
+.fit-timer-clock { color: var(--fit-gold-strong); }
+.fit-timer-reps-value { color: var(--fit-ink); }
+.fit-day-saved { background: rgba(240, 208, 137, 0.12); border-color: rgba(216, 180, 95, 0.45); }
+.fit-day-saved-name, .fit-day-saved-score { color: var(--fit-gold-strong); }
+.fit-pill.is-good { background: rgba(240, 208, 137, 0.16); color: var(--fit-gold-strong); }
+.fit-cell-score.is-good, .fit-cell-rating.is-good, .fit-session-delta.is-good { color: var(--fit-gold-strong); }
+.fit-stat-value { color: var(--fit-ink); }
+.fit-test-index { background: rgba(216, 180, 95, 0.12); border-color: rgba(216, 180, 95, 0.34); color: var(--fit-gold); }
+
+/* الحقول */
+.fit-input, .fit-textarea {
+    background: #0f0d0a;
+    border-color: rgba(216, 180, 95, 0.22);
+    color: var(--fit-ink);
+}
+.fit-input::placeholder, .fit-textarea::placeholder { color: #7d7362; }
+.fit-input:focus, .fit-textarea:focus { border-color: var(--fit-gold); box-shadow: 0 0 0 3px rgba(216, 180, 95, 0.18); }
+select.fit-input { color: var(--fit-ink); }
+
+/* الطباعة: أبيض وأسود نظيف */
+@media print {
+    html, body {
+        background: #fff !important;
+        background-image: none !important;
+    }
+    body::before { display: none !important; }
+    #root { position: static; }
+    .file-header {
+        background-image: none !important;
+        border: 0 !important;
+        padding: 0 !important;
+        box-shadow: none !important;
+    }
+    .file-header .file-title { color: #000 !important; text-shadow: none !important; }
+    .file-header .file-fact, .file-header .file-intro { color: #333 !important; }
+    .fit-report { background: #fff !important; color: #111 !important; border: 0 !important; }
+    .fit-report-table th { background: #f2f2f2 !important; color: #111 !important; }
+    .fit-report-table td { color: #111 !important; }
+    .fit-report-meta, .fit-report-note, .fit-report-sign { color: #555 !important; }
+    .fit-cell, .fit-stat, .fit-pill, .fit-chip { background: #f4f4f4 !important; color: #111 !important; }
+}
