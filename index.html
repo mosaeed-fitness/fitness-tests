@@ -62,6 +62,19 @@
         if (!root || root.innerHTML.trim() === '') heal();
       }, 4000);
     });
+    // لو الـservice worker الجديد قال إن فيه نسخة أحدث، حدّث الصفحة مرة واحدة
+    try {
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.addEventListener('message', function (event) {
+          if (!event.data || event.data.type !== 'fit-new-version') return;
+          try {
+            if (sessionStorage.getItem('fit.reloaded.v1') === '1') return;
+            sessionStorage.setItem('fit.reloaded.v1', '1');
+          } catch (error) { return; }
+          location.reload();
+        });
+      }
+    } catch (error) { /* ignore */ }
   })();
 </script>
 </body>
