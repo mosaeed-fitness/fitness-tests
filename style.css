@@ -997,3 +997,16 @@ html.fit-bg-ready .file-header {
 body, .file-card, .file-card * {
     font-family: -apple-system, "SF Pro Text", "Segoe UI", "Noto Naskh Arabic", Tahoma, system-ui, sans-serif;
 }
+
+/* نفس الفكرة لباقي متغيّرات الخطوط، ومنع تحميل ملفات الخطوط اللاتينية نهائيًا */
+:root, html, body {
+    --file-font-display: -apple-system, "SF Pro Display", "Segoe UI", "Noto Naskh Arabic", Tahoma, system-ui, sans-serif;
+    --file-font-text: -apple-system, "SF Pro Text", "Segoe UI", "Noto Naskh Arabic", Tahoma, system-ui, sans-serif;
+}
+html, body, .file-card, .file-card * {
+    font-family: -apple-system, "SF Pro Text", "Segoe UI", "Noto Naskh Arabic", Tahoma, system-ui, sans-serif;
+}
+@font-face { font-family: "Aime"; src: local("Georgia"), local("Times New Roman"); font-display: swap; }
+@font-face { font-family: "GT America"; src: local("Helvetica Neue"), local("Arial"); font-display: swap; }
+@font-face { font-family: "KMR Melange Grotesk"; src: local("Helvetica Neue"), local("Arial"); font-display: swap; }
+@font-face { font-family: "Season Mix"; src: local("Georgia"), local("Times New Roman"); font-display: swap; }
