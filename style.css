@@ -853,3 +853,11 @@ select.fit-input { color: var(--fit-ink); }
     font-weight: 700;
 }
 .file-size, .file-close, .file-badge { color: #14110c; }
+
+/* درجات التقييم: ألوان أوضح على الأسود */
+.fit-pill.is-bad { background: rgba(239, 138, 122, 0.18); color: #ffa596; }
+.fit-pill.is-warn { background: rgba(224, 169, 74, 0.20); color: #f2bd6e; }
+.fit-cell-score.is-bad, .fit-cell-rating.is-bad, .fit-session-delta.is-bad { color: #ffa596; }
+.fit-cell-score.is-warn, .fit-cell-rating.is-warn { color: #f2bd6e; }
+.fit-error, .fit-chip.is-warn { color: #ffa596; }
+.fit-chip.is-warn { background: rgba(239, 138, 122, 0.18); }
