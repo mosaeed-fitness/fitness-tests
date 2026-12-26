@@ -729,7 +729,7 @@ body {
     background-attachment: fixed;
 }
 /* الصورة بتتحمّل بعد ما المحتوى يظهر — html.fit-bg-ready بيضاف بعد التحميل */
-html.fit-bg-ready body { background-image: url("./bg.jpg"); }
+html.fit-bg-ready body { background-image: url("./bg.jpg?v=68"); }
 body::before {
     content: "";
     position: fixed;
@@ -986,7 +986,7 @@ select.fit-input { color: var(--fit-ink); }
 html.fit-bg-ready .file-header {
     background-image:
         linear-gradient(180deg, rgba(8, 7, 6, 0.55) 0%, rgba(8, 7, 6, 0.86) 45%, rgba(10, 9, 8, 0.98) 100%),
-        url("./hero.jpg");
+        url("./hero.jpg?v=68");
 }
 
 /* خطوط النظام بدل ملفات الخطوط اللاتينية (حوالي ٢٤٠ كيلو) — العربي أصلاً بيتعرض بخط الجهاز */
