@@ -1,6 +1,6 @@
 // Network-first with a cache fallback: the app works offline, and a new version lands as soon as
 // the phone is online instead of being pinned to the first copy it ever saw.
-const CACHE = 'fitness-app-v4';
+const CACHE = 'fitness-app-v5';
 const SHELL = [
     './', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png',
     './kit.css', './style.css', './main.js', './bg.jpg', './hero.jpg',
@@ -19,6 +19,14 @@ self.addEventListener('activate', (event) => {
         caches.keys()
             .then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key))))
             .then(() => self.clients.claim())
+            .then(() => {
+                // خلّي أي نسخة قديمة من الصفحة تعيد التحميل مرة واحدة على النسخة الجديدة
+                return self.clients.matchAll({ type: 'window' }).then((list) => {
+                    for (const client of list) {
+                        try { client.postMessage({ type: 'fit-new-version', cache: CACHE }); } catch (error) { /* ignore */ }
+                    }
+                });
+            })
     );
 });
 
