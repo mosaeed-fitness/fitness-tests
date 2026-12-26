@@ -602,26 +602,26 @@ h1, h2, h3, .fit-name, .fit-stat-value, .fit-report-title, .fit-card-print-head,
    ضبط الألوان والتباين — دافي ومقروء في الشمس
    ============================================================ */
 html:not([data-fit-theme="dark"]) {
-    --fit-page: #f6f2ea;
-    --fit-surface: #fdfaf3;
-    --fit-surface-2: #f1ece2;
-    --fit-line: #e4dccd;
-    --fit-ink: #1b1916;
-    --fit-ink-2: #57504a;
-    --fit-ink-3: #7a7269;
-    --fit-good: #1b6b4f;
-    --fit-good-wash: rgba(27, 107, 79, 0.11);
-    --fit-warn: #8a5a12;
-    --fit-warn-wash: rgba(138, 90, 18, 0.13);
-    --fit-bad: #9e3226;
-    --fit-bad-wash: rgba(158, 50, 38, 0.10);
+    --fit-page: #0a0908;
+    --fit-surface: #14110d;
+    --fit-surface-2: #1f1a13;
+    --fit-line: rgba(216, 180, 95, 0.22);
+    --fit-ink: #f7f0e2;
+    --fit-ink-2: #c6b79c;
+    --fit-ink-3: #94886f;
+    --fit-good: #f0d089;
+    --fit-good-wash: rgba(240, 208, 137, 0.14);
+    --fit-warn: #e0a94a;
+    --fit-warn-wash: rgba(224, 169, 74, 0.15);
+    --fit-bad: #ef8a7a;
+    --fit-bad-wash: rgba(239, 138, 122, 0.14);
 }
 [data-fit-theme="dark"] {
-    --fit-ink-2: #b6c0cb;
-    --fit-ink-3: #8b96a2;
-    --fit-good: #5fdcaa;
-    --fit-warn: #eab55c;
-    --fit-bad: #ff9a90;
+    --fit-ink-2: #c6b79c;
+    --fit-ink-3: #94886f;
+    --fit-good: #f0d089;
+    --fit-warn: #e0a94a;
+    --fit-bad: #ef8a7a;
 }
 
 /* نصوص صغيرة أوضح */
