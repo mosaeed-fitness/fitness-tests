@@ -861,3 +861,36 @@ select.fit-input { color: var(--fit-ink); }
 .fit-cell-score.is-warn, .fit-cell-rating.is-warn { color: #f2bd6e; }
 .fit-error, .fit-chip.is-warn { color: #ffa596; }
 .fit-chip.is-warn { background: rgba(239, 138, 122, 0.18); }
+
+/* ============================================================
+   تدفق واحد ورا بعضه: خطوات مرقّمة في شاشة التسجيل
+   ============================================================ */
+.fit-step {
+    display: grid;
+    gap: 12px;
+    padding: 14px;
+    border: 1px solid rgba(216, 180, 95, 0.22);
+    border-radius: 16px;
+    background: rgba(20, 17, 13, 0.94);
+}
+.fit-step-head { display: flex; align-items: center; gap: 10px; }
+.fit-step-no {
+    display: inline-grid; place-items: center;
+    width: 28px; height: 28px; flex: 0 0 auto;
+    border-radius: 50%;
+    background: linear-gradient(180deg, #f0cf7a 0%, #cfa64a 100%);
+    color: #14110c; font-size: 14px; font-weight: 700;
+}
+.fit-step-title { font-size: 16px; font-weight: 700; color: var(--fit-ink); }
+.fit-step-hint { margin-inline-start: auto; font-size: 12px; color: var(--fit-ink-2); font-variant-numeric: tabular-nums; }
+.fit-step-save .file-button[data-variant="primary"] { width: 100%; min-height: 56px; font-size: 17px; }
+.fit-step-save .file-caption { font-size: 12px; line-height: 18px; color: var(--fit-ink-2); }
+
+/* شاشة التسجيل: هيدر مختصر وأهداف لمس أكبر */
+[data-fit-view="day"] .file-header { padding: 14px 16px 12px; border-radius: 16px; }
+[data-fit-view="day"] .file-header .file-title { font-size: 24px; }
+[data-fit-view="day"] .file-header .file-intro { display: none; }
+[data-fit-view="day"] .fit-input { min-height: 52px; font-size: 17px; }
+[data-fit-view="day"] .fit-input-score { min-height: 56px; font-size: 24px; }
+[data-fit-view="day"] .fit-day-test .file-button { min-height: 46px; padding: 0 16px; }
+[data-fit-view="day"] .file-closing { display: none; }
